@@ -1,0 +1,377 @@
+/* General Body Styles */
+body {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Hero Section Styling */
+.hero {
+    height: 100vh; /* Full screen height */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://tb-static.uber.com/prod/enhanced-images/image-touchup-v1/7a47e411a2b798ad7ef155e72ef413c2/204bcac5df93f2dd09088b2161260bac.jpeg');
+    /* NOTE: The URL above is a placeholder image. We can replace it later! */
+    background-size: cover;
+    background-position: center;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 20px;
+}
+
+/* Styling the Text */
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 6rem; /* Large, impactful text */
+    margin: 0;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin: 20px 0;
+    font-weight: 400;
+}
+
+/* Styling the "Call to Action" Button */
+.cta-button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #d4a373; /* A warm, earthy gold color */
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #a9825b; /* A slightly darker shade on hover */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 4rem;
+    }
+    .hero p {
+        font-size: 1.2rem;
+    }
+}
+
+/* Our Story Section Styling */
+.about-section {
+    padding: 80px 20px;
+    background-color: #fdfaf6; /* A very light, warm off-white */
+}
+
+/* A reusable container for centered content with a max-width */
+.container {
+    max-width: 1100px;
+    margin: 0 auto; /* This centers the container */
+    display: flex;
+    align-items: center;
+    gap: 50px; /* Space between the image and text */
+}
+
+.about-image {
+    flex: 1; /* Takes up half the space */
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.about-text {
+    flex: 1; /* Takes up the other half */
+}
+
+/* Reusable Section Heading Style */
+.section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Responsive adjustments for stacking columns on smaller screens */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Stack image and text vertically */
+    }
+
+    .section-heading {
+        font-size: 2.5rem;
+        text-align: center;
+    }
+}
+
+/* Menu Section Styling */
+.menu-section {
+    padding: 80px 20px;
+    background-color: #fff; /* White background to alternate with the section above */
+}
+
+/* We use a slightly narrower container for text-heavy sections like the menu */
+.container-narrow {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center; /* Center the section heading */
+}
+
+.menu-category {
+    margin-top: 50px;
+    text-align: left; /* Align category content to the left */
+}
+
+.menu-category h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #333;
+    border-bottom: 2px solid #d4a373; /* Accent color border */
+    display: inline-block; /* Make the border only as wide as the text */
+    padding-bottom: 5px;
+    margin-bottom: 30px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns */
+    gap: 40px 30px; /* Space between rows and columns */
+}
+
+.menu-item {
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee; /* A subtle separator for each item */
+}
+
+.menu-item-header {
+    display: flex;
+    justify-content: space-between; /* Puts name on left, price on right */
+    align-items: baseline;
+}
+
+.menu-item-header h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #333;
+    margin: 0;
+}
+
+.price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #d4a373;
+}
+
+.menu-item-description {
+    font-size: 0.95rem;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Responsive adjustments for menu */
+@media (max-width: 768px) {
+    .menu-grid {
+        grid-template-columns: 1fr; /* A single column on smaller screens */
+    }
+}
+
+/* Gallery Section Styling */
+.gallery-section {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #fdfaf6; /* Same warm off-white as the about section */
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px; /* The space between the images */
+    margin-top: 40px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This makes all images cover their container without stretching */
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05); /* A subtle zoom effect on hover */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Contact Section Styling */
+.contact-section {
+    padding: 80px 20px;
+    background-color: #fff;
+}
+
+.contact-details {
+    flex: 1;
+}
+
+.contact-details p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.contact-details a {
+    color: #d4a373;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+    color: #333;
+}
+
+.opening-hours {
+    margin-top: 30px;
+}
+
+.opening-hours h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+/* Update this rule to be more specific and complete */
+a.order-button {
+    margin-top: 20px;
+    background-color: #d4a373; /* Re-apply the gold background */
+    color: white;              /* Re-apply the white text color */
+    padding: 12px 30px;
+}
+
+/* Also add a specific hover state for it */
+a.order-button:hover {
+    background-color: #a9825b; /* Darken the background on hover */
+    color: white;              /* Ensure the text stays white on hover */
+}
+.contact-map {
+    flex: 1;
+    min-height: 400px;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 8px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Back to Top Button Styling */
+.back-to-top-button {
+    position: fixed; /* This is key - it keeps the button in place while scrolling */
+    bottom: 30px;
+    right: 30px;
+    
+    background-color: #d4a373; /* Using our brand's gold color */
+    color: white;
+    
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; /* Makes it a circle */
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 1000; /* Ensures it's on top of other content */
+    
+    /* For the smooth fade-in/out effect */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: opacity 0.4s, visibility 0.4s, transform 0.4s;
+}
+
+/* The style for when the button is visible */
+.back-to-top-button.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top-button:hover {
+    background-color: #a9825b; /* Darker shade on hover */
+}
+
+/* FAQ Section Styling */
+.faq-section {
+    padding: 80px 20px;
+    background-color: #fff; /* White background to separate it visually */
+}
+
+.faq-item {
+    margin-bottom: 40px; /* Space between each Q&A pair */
+    max-width: 750px; /* Keep lines from getting too long */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.faq-question {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 35px; /* Make space for the 'Q:' icon */
+}
+
+/* Using a pseudo-element to add a "Q:" before the question */
+.faq-question::before {
+    content: 'Q.';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #d4a373; /* Our gold accent color */
+    font-weight: 700;
+}
+
+.faq-answer {
+    font-size: 1.1rem;
+    color: #555;
+    padding-left: 35px; /* Align the answer with the question */
+    margin: 0;
+    border-left: 3px solid #f0e6d8; /* A subtle left border for style */
+    padding-left: 30px;
+}
